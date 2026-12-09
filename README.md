@@ -1,4 +1,4 @@
-<h1 align="center">👋 안녕하세요, 우현수입니다!</h1>
+<h1 align="center">👋 안녕하세요,저는 우현수입니다</h1>
 
 <p align="center">
   <strong>디자인을 할 줄 아는 프론트엔드 개발자를 꿈꿉니다.</strong><br>
