@@ -2,7 +2,8 @@
 
 <p align="center">
   <b>Computer Science Information Engineering Student</b><br>
-  웹 개발과 앱 개발에 관심을 가지고 꾸준히 성장하고 있는 초보 개발자입니다.
+  <b>Aspiring Frontend Developer · Web · Mobile App · Application Software</b><br>
+  자아성찰을 통해 꾸준히 성장하며, 사용자에게 필요한 서비스를 만드는 예비 개발자입니다.
 </p>
 
 
@@ -14,19 +15,30 @@
 
 ## 🙋 About Me
 
-안녕하세요.
+가톨릭대학교 **컴퓨터정보공학부 3학년**에 재학 중인 우현수입니다. 컴퓨터공학 전공심화 과정에서 전공 지식을 쌓고 있으며, 팀 프로젝트와 개인 프로젝트를 통해 실제 서비스 개발 역량을 발전시키고 있습니다.
 
-현재 **컴퓨터정보공학부 3학년**에 재학 중이며, 컴퓨터공학 전공심화 과정을 통해 다양한 컴퓨터공학 지식을 배우고 있습니다.
+직접 기획한 화면을 코드로 구현하고, 사용자의 입장에서 불편한 부분을 발견하여 개선하는 과정에 가장 큰 흥미를 느낍니다. 프로그래밍을 핵심 전문성으로, UI·UX를 차별화 역량으로 삼고 있습니다.
 
-실제로 사용할 수 있는 **웹 서비스를 개발하는 프로젝트**에 가장 큰 관심을 가지고 있으며,
-앞으로는 **모바일 애플리케이션 개발**에도 도전해 보고 싶습니다.
-
-아직 다양한 프로젝트 경험은 많지 않지만,
-새로운 기술을 배우고 여러 프로젝트와 협업을 경험하며 꾸준히 성장하는 것을 목표로 하고 있습니다.
+- **책임감과 완성도:** 맡은 업무를 책임 있게 수행하며 결과물의 품질을 높이기 위해 노력합니다.
+- **자기주도적 성장:** 모르는 것은 적극적으로 배우고, 시행착오에서 교훈을 얻어 다음 작업에 반영합니다.
+- **효율과 우선순위:** 완성도에 집중하다 세부 사항에 지나치게 많은 시간을 쓰지 않도록 중요도와 우선순위를 구분하며 개선하고 있습니다.
 
 🍎 **맥북을 메인 개발 환경으로 사용하고 있습니다.**
 
 ✈️ 여행을 좋아하며 새로운 경험을 즐깁니다.
+
+---
+
+## 🎯 Career Goals
+
+**디자인을 할 줄 아는 프론트엔드 개발자**를 핵심 진로로 삼고, 웹을 넘어 모바일 애플리케이션과 응용 소프트웨어 개발까지 역량을 확장하고자 합니다.
+
+| 희망 직무 | 성장 방향 |
+| --- | --- |
+| 프론트엔드 개발자 (Frontend Developer) | UI 구현, 반응형 웹, UI·UX 개선, API 연동, 성능과 접근성 |
+| 웹 개발자 (Web Developer) | 사용성과 안정성을 고려한 실용적인 웹 서비스 개발 |
+| 모바일 앱 개발자 (Mobile App Developer) | iOS·Android 환경의 모바일 UI·UX, 크로스 플랫폼 개발 학습 |
+| 응용 소프트웨어 개발자 (Application Software Developer) | 요구사항 기반 기능 구현, 데이터 처리, 시스템 연동 및 성능 개선 |
 
 ---
 
@@ -46,16 +58,64 @@
 
 ---
 
+## 🚀 Projects
+
+### 또랑 (DDORANG) — 팀 프로젝트
+**2026.09 ~ 2026.11 · 가톨릭대학교 교내 학술제 대상**
+
+지역사회 빗물받이 관리 및 침수 예방을 위한 주민 참여형 웹 서비스입니다.
+
+- UI·UX 설계 및 개선 총괄, React·TypeScript·Vite 기반 프론트엔드 개발 참여
+- 로그인, 회원가입, 온보딩, 프로필, 설정 등 사용자 인터페이스 개발 참여
+- 팀원들과 협업하여 사용성과 서비스 완성도를 향상시키고 교내 학술제 대상 수상
+
+### 요릭키텐카이 (Yorick Kitenkai) — 개인 프로젝트
+**2026.11 ~ 현재 · 개발 중**
+
+리그 오브 레전드 경기 기록을 활용하는 개인 맞춤형 전적 분석 및 AI 코칭 웹 서비스입니다. 기존 전적 검색 서비스에서 자신의 플레이에 대한 구체적인 개선 방향을 파악하기 어렵다는 문제에서 출발했습니다.
+
+- 서비스 기획, UI·UX 설계 및 프론트엔드 직접 개발 주도
+- Riot API 기반 경기 데이터 수집·시각화 및 AI 분석 기능 개발 추진
+- 단순한 전적 제공을 넘어 실제 경기의 판단과 개선점을 분석하고 다음 경기에서 적용할 수 있는 코칭 제공을 목표로 함
+- GitHub 기반 버전 관리와 보안·정확성·유지보수성을 고려한 개발 진행
+
+---
+
+## 🏆 Education & Activities
+
+| 기간 | 활동 |
+| --- | --- |
+| 2026.09 ~ 2026.11 | 가톨릭대학교 컴퓨터정보공학부 학술제 팀 프로젝트 '또랑' 대상 수상 |
+| 2026.07 ~ 2026.08 | 코멘토 프론트엔드 현직자 직무부트캠프 5주 과정 수료 |
+| 2026.03 ~ 2026.06 | 가톨릭대학교 중앙 IT 동아리 COMA 활동 |
+| 2025.04 ~ 2025.12 | 컴퓨터정보공학부 학생회 총무차장 |
+| 2025.03 ~ 2025.06 | GDG on Campus 백엔드 개발 기술 스터디 10주 과정 수료 |
+
+다양한 서비스 현장 근무를 통해 고객의 요구를 파악하고, 동료와 협력하며, 낯선 업무도 스스로 학습하는 태도를 길렀습니다. 현대프리미엄아울렛 송도점에서 반복 근무 요청을 받은 경험과 쉐라톤 그랜드 인천 호텔에서 신규 근무자의 업무 적응을 도운 경험을 통해 성실한 업무 수행과 신뢰의 중요성을 배웠습니다.
+
+---
+
 ## 💻 Tech Stack
 
-### Languages
+### Frontend & Web
 
 <p>
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
+</p>
+
+### Programming & Backend Foundations
+
+<p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logoColor=white"/>
 </p>
 
 ### Development Environment
@@ -65,21 +125,26 @@
 <img src="https://img.shields.io/badge/MacBook-999999?style=for-the-badge&logo=apple&logoColor=white"/>
 </p>
 
-### Tools
+### Tools & Deployment
 
 <p>
 <img src="https://img.shields.io/badge/VS Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-<img src="https://img.shields.io/badge/IntelliJ IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white"/>
+<img src="https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
 </p>
 
 ---
 
 ## 🎯 Interests
 
-- 🌐 Web Development
-- 📱 Mobile App Development
-- 🤝 Team Project
-- 💡 Learning New Technologies
+- 🌐 Frontend & Web Development
+- 📱 Mobile App & Cross-platform Development
+- 💻 Application Software Development
+- 🎨 UI/UX Design & Data Visualization
+- 🤝 Team Project & Collaboration
+- 💡 Learning New Technologies & AI-assisted Development
 
 ---
 
