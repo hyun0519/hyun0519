@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="258" viewBox="0 0 1200 258" role="img" aria-labelledby="title desc">
+  <title id="title">Design with intent. Build with care.</title>
+  <desc id="desc">A navy and blue portfolio banner with a geometric interface layout and a restrained mint accent.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111D30"/>
+      <stop offset="1" stop-color="#203D60"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#A7C5E5" stroke-opacity=".09"/>
+    </pattern>
+    <clipPath id="clip"><rect width="1200" height="258" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="258" fill="url(#bg)"/>
+    <rect x="726" width="474" height="258" fill="url(#grid)"/>
+    <rect x="58" y="38" width="30" height="4" rx="2" fill="#83E0CB"/>
+    <text x="100" y="44" fill="#B9D0E7" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2">HYUNSOO WOO / DEVELOPER PORTFOLIO</text>
+    <g font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="54" letter-spacing="-1.6">
+      <text x="57" y="115" fill="#F8FAFC">Design with intent.</text>
+      <text x="57" y="176" fill="#83E0CB">Build with care.</text>
+    </g>
+    <text x="60" y="224" fill="#B9D0E7" font-family="Arial, sans-serif" font-size="19" letter-spacing=".5">Frontend Development  /  UI &amp; UX  /  Collaboration</text>
+    <g transform="translate(829 36)">
+      <rect x="0" y="0" width="303" height="186" rx="16" fill="#182A43" stroke="#7697B8" stroke-opacity=".75"/>
+      <path d="M0 36H303" stroke="#7697B8" stroke-opacity=".45"/>
+      <circle cx="20" cy="18" r="4" fill="#83E0CB"/>
+      <circle cx="34" cy="18" r="4" fill="#94ACC8"/>
+      <circle cx="48" cy="18" r="4" fill="#94ACC8"/>
+      <rect x="16" y="53" width="87" height="117" rx="9" fill="#253F5C"/>
+      <rect x="29" y="67" width="56" height="6" rx="3" fill="#83E0CB"/>
+      <rect x="29" y="87" width="46" height="5" rx="2.5" fill="#7898B7"/>
+      <rect x="29" y="101" width="55" height="5" rx="2.5" fill="#7898B7"/>
+      <rect x="29" y="115" width="37" height="5" rx="2.5" fill="#7898B7"/>
+      <rect x="116" y="53" width="171" height="52" rx="9" fill="#294969"/>
+      <path d="M137 90 161 77 181 83 210 67 232 75 266 62" fill="none" stroke="#83E0CB" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="116" y="117" width="78" height="53" rx="9" fill="#365578"/>
+      <rect x="205" y="117" width="82" height="53" rx="9" fill="#244961"/>
+      <rect x="128" y="130" width="38" height="5" rx="2.5" fill="#C6D9E9"/>
+      <rect x="128" y="145" width="49" height="8" rx="4" fill="#83E0CB"/>
+      <rect x="217" y="130" width="46" height="5" rx="2.5" fill="#C6D9E9"/>
+      <rect x="217" y="145" width="29" height="8" rx="4" fill="#83E0CB"/>
+    </g>
+  </g>
+</svg>
