@@ -97,7 +97,9 @@
 
 ## 💻 Tech Stack
 
-### Frontend & Web
+### Core Technologies — 핵심 학습 및 개발 기술
+
+현재 집중적으로 학습하고 프로젝트에 활용하는 기술입니다. 모든 기술에 능숙하다는 의미는 아닙니다.
 
 <p>
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
@@ -108,7 +110,9 @@
 <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
 </p>
 
-### Programming & Backend Foundations
+### Learning & Experience — 학습 및 경험 기술
+
+전공 수업과 스터디 등을 통해 기초를 학습하거나 사용해 본 기술입니다.
 
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
@@ -118,14 +122,18 @@
 <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logoColor=white"/>
 </p>
 
-### Development Environment
+### Development Environment — 개발 환경
+
+현재 사용하는 개발 환경입니다.
 
 <p>
 <img src="https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white"/>
 <img src="https://img.shields.io/badge/MacBook-999999?style=for-the-badge&logo=apple&logoColor=white"/>
 </p>
 
-### Tools & Deployment
+### Tools & Deployment — 사용 경험이 있는 도구
+
+개발 과정에서 사용해 본 도구 및 배포 환경입니다.
 
 <p>
 <img src="https://img.shields.io/badge/VS Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
