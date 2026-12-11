@@ -45,7 +45,7 @@
 
 ## 🚀 Projects
 
-### <img src="./assets/ddorang-icon.png" alt="또랑 앱 아이콘" width="28" height="28"> 또랑 (DDORANG)
+### <sub><img src="./assets/ddorang-icon.png" alt="또랑 앱 아이콘" width="28" height="28"></sub>&nbsp;&nbsp;또랑 (DDORANG)
 
 <img alt="Team Project" src="https://img.shields.io/badge/Team_Project-334155?style=flat-square"> <img alt="Grand Prize" src="https://img.shields.io/badge/Grand_Prize-18796B?style=flat-square">
 
