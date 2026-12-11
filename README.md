@@ -184,7 +184,7 @@ AI는 기술 학습, 코드 리뷰, 개발 생산성을 높이는 도구로 활�
 
 <a name="profile-experience"></a>
 
-## 🏆 Experience
+## 🏆 Experience & Awards
 
 | 기간 | 교육 및 활동 |
 | :--- | :--- |
