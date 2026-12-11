@@ -63,7 +63,7 @@
 
 <br>
 
-### 요릭키텐카이 (Yorick Kitenkai)
+### <sub><img src="./assets/yorick-kitenkai-icon.png" alt="요릭키텐카이 앱 아이콘" width="28" height="28"></sub>&nbsp;&nbsp;요릭키텐카이 (Yorick Kitenkai)
 
 <img alt="Personal Project" src="https://img.shields.io/badge/Personal_Project-334155?style=flat-square"> <img alt="In Development" src="https://img.shields.io/badge/In_Development-2463A1?style=flat-square">
 
