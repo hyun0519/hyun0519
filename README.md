@@ -25,7 +25,7 @@
 
 <br>
 
-## 🙋 About Me
+# 🙋 About Me
 
 가톨릭대학교 **컴퓨터정보공학부 3학년**에 재학 중입니다. 전공심화 과정과 팀·개인 프로젝트를 통해 개발 역량을 쌓고 있습니다.
 
@@ -43,7 +43,7 @@
 
 <a name="profile-projects"></a>
 
-## 🚀 Projects
+# 🚀 Projects
 
 ## <sub><img src="./assets/ddorang-icon.png" alt="또랑 앱 아이콘" width="35" height="35"></sub>&nbsp;&nbsp;또랑 (DDORANG)
 
@@ -85,7 +85,7 @@
 
 <a name="profile-tech"></a>
 
-## 💻 Tech Stack
+# 💻 Tech Stack
 
 ### Core Technologies
 
@@ -127,7 +127,7 @@
 
 <a name="profile-collaboration"></a>
 
-## 🤝 Collaboration
+# 🤝 Collaboration
 
 > **혼자 잘하는 것만큼, 함께 일하기 좋은 사람이 되는 것도 중요하게 생각합니다.**
 
@@ -151,7 +151,7 @@
 
 <a name="profile-growth"></a>
 
-## 🌱 Development & Growth
+# 🌱 Development & Growth
 
 ### 1. 개발 철학
 
@@ -192,7 +192,7 @@ AI는 기술 학습, 코드 리뷰, 개발 생산성을 높이는 도구로 활�
 
 <a name="profile-experience"></a>
 
-## 🏆 Experience & Awards
+# 🏆 Experience & Awards
 
 | 기간 | 교육 및 활동 |
 | :--- | :--- |
@@ -214,7 +214,7 @@ AI는 기술 학습, 코드 리뷰, 개발 생산성을 높이는 도구로 활�
 
 <a name="profile-contact"></a>
 
-## 📫 Contact
+# 📫 Contact
 
 팀 프로젝트, 해커톤, 공모전 등 함께 새로운 서비스를 만들어 갈 기회를 좋아합니다. 서로의 장점을 배우고 함께 성장할 팀원을 찾고 계시다면 편하게 연락 주세요!
 
