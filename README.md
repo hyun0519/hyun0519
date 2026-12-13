@@ -77,6 +77,7 @@ $\color{green}{\text{프로그래밍}}$을 핵심 전문성으로, $\color{green
 ### 개발 방향
 
 - 서비스 기획, UI·UX 설계 및 프론트엔드 구현 $\color{green}{\text{직접 주도}}$
+- ChatGPT Work를 활용한 앱 아이콘 디자인 기획·시안 선정 및 브랜드 정체성 구축
 - 경기 데이터 수집·시각화 및 AI 분석 기능 개발
 - GitHub 기반 개발 과정 관리, $\color{purple}{\text{보안·정확성·유지보수성}}$ 고려
 
